@@ -2,7 +2,7 @@
 
 Everything about watering plants on time, and what to do when the app isn't cooperating.
 
-**Email:** tyryncrow@gmail.com — put a short description in the subject line. Include your iOS version and whether you're signed in; it usually saves a round trip.
+**Email:** tSupport.greenthumb@gmail.com — put a short description in the subject line. Include your iOS version and whether you're signed in; it usually saves a round trip.
 
 ---
 
@@ -121,7 +121,7 @@ Full detail on what's collected and where it goes is in the [Privacy Policy](pri
 
 ## Still stuck?
 
-Email **tyryncrow@gmail.com**. Useful things to include:
+Email **Support.greenthumb@gmail.com**. Useful things to include:
 
 - What you expected, and what happened instead
 - Your iOS version and device
