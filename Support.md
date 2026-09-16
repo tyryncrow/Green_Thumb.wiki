@@ -2,7 +2,7 @@
 
 Everything about watering plants on time, and what to do when the app isn't cooperating.
 
-**Email:** tSupport.greenthumb@gmail.com — put a short description in the subject line. Include your iOS version and whether you're signed in; it usually saves a round trip.
+**Email:** Support.greenthumb@gmail.com — put a short description in the subject line. Include your iOS version and whether you're signed in; it usually saves a round trip.
 
 ---
 
