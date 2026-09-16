@@ -1,6 +1,6 @@
 # GreenThumb — Privacy Policy
 
-**Effective:** 28 August 2026 · **Last updated:** 28 August 2026 · **Version:** 1.0
+**Effective:** 15 September 2026 · **Last updated:** 15 September 2026 · **Version:** 1.1
 
 GreenThumb keeps a list of your plants and reminds you to water them. It collects what it needs to do that, and nothing else. There is no advertising, no analytics, and no tracking of any kind.
 
@@ -118,7 +118,7 @@ If this policy changes, the updated version is posted here with a new "last upda
 
 Questions, requests, or a data-deletion ask:
 
-**tyryncrow@gmail.com**
+**Support.greenthumb@gmail.com**
 
 Please put "GreenThumb Privacy" in the subject line so it doesn't get lost.
 
